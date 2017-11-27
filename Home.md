@@ -1,0 +1,1 @@
+Welcome to the Planar wiki! Here, you'll find detailed API documentation regarding the methods that the Planar package exposes (whenever I get around to writing it of course).
